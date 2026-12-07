@@ -1,0 +1,6 @@
+{
+  "name": "Эллада",
+  "description": "Подготовка к работе по истории Древней Греции: хронология, историография, словарь понятий, списки и интерактивные тренажёры.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

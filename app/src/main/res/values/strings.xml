@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Эллада</string>
+    <string name="app_subtitle">История Древней Греции</string>
+    <string name="tab_home">Обзор</string>
+    <string name="tab_timeline">Хронология</string>
+    <string name="tab_reference">Справочник</string>
+    <string name="tab_practice">Тренажёр</string>
+    <string name="hero_badge">ПОДГОТОВКА К РАБОТЕ</string>
+    <string name="hero_title">Древняя Греция</string>
+    <string name="hero_readiness_label">Освоено материалов</string>
+    <string name="action_flashcards">Флеш-карточки</string>
+    <string name="action_exam_quiz">Тест по билетам</string>
+    <string name="action_timeline_drill">Хроно-лента</string>
+    <string name="action_review_bookmarks">Закладки</string>
+    <string name="section_curriculum_title">Разделы программы</string>
+    <string name="section_recent_attempts">История проверок</string>
+    <string name="empty_attempts_title">Пока нет завершённых тестов</string>
+    <string name="empty_attempts_desc">Запустите экзаменационный тест или хроно-ленту, чтобы увидеть динамику подготовки.</string>
+    <string name="search_chronology_hint">Поиск по дате, событию или имени…</string>
+    <string name="search_dictionary_hint">Поиск термина или определения…</string>
+    <string name="cd_bookmark_toggle">Добавить или убрать из закладок</string>
+    <string name="cd_mastered_toggle">Отметить как изученное</string>
+    <string name="cd_back">Назад</string>
+    <string name="reset_progress_button">Сбросить прогресс</string>
+    <string name="reset_progress_confirm">Обнулить все отметки изучения и закладки?</string>
+</resources>
